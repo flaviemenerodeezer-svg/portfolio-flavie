@@ -1,0 +1,341 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: #f8dce6;
+  color: #60693f;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+header {
+  background-color: #f6cbd8;
+  height: 90px;
+  padding: 0 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+.logo p {
+  margin: 5px 0 0;
+  letter-spacing: 4px;
+  font-size: 14px;
+}
+
+nav a {
+  margin-left: 35px;
+  font-size: 15px;
+  text-decoration: none;
+  color: #60693f;
+}
+
+nav a:hover {
+  color: #e89aaf;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 28px;
+  height: 3px;
+  background-color: #60693f;
+  margin: 4px 0;
+}
+
+.hero {
+  display: flex;
+  min-height: 620px;
+  background-color: #fdf9f4;
+}
+
+.hero-text {
+  width: 45%;
+  padding: 100px 0 0 85px;
+}
+
+.hero-text h1 {
+  font-size: 86px;
+  line-height: 0.95;
+  margin: 0;
+  color: #687149;
+}
+
+.hero-text h3 {
+  color: #e89aaf;
+  letter-spacing: 3px;
+  font-size: 16px;
+  margin-top: 30px;
+}
+
+.trait {
+  width: 65px;
+  height: 3px;
+  background-color: #e89aaf;
+  margin: 22px 0;
+}
+
+.hero-text p {
+  width: 360px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #4d5037;
+}
+
+.hero-img {
+  width: 55%;
+}
+
+.hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.about {
+  background-color: #687149;
+  color: white;
+  display: flex;
+  padding: 55px 85px;
+  gap: 80px;
+}
+
+.about-text {
+  width: 45%;
+}
+
+.about h2 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.about p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.qualites {
+  width: 55%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+}
+
+.qualites h3 {
+  color: #f6cbd8;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.projects {
+  background-color: #f8dce6;
+  padding: 55px 80px 70px;
+  text-align: center;
+}
+
+.projects h2,
+.experiences h2 {
+  font-size: 34px;
+  margin: 0;
+}
+
+.center {
+  margin: 15px auto 35px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card {
+  background-color: #fffaf5;
+  width: 280px;
+  padding: 18px;
+  text-align: left;
+}
+
+.card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 12px;
+  background-color: #687149;
+  color: white;
+  padding: 10px 16px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #e89aaf;
+}
+
+.experiences {
+  background-color: #fdf9f4;
+  padding: 55px 80px;
+  text-align: center;
+}
+
+.experience-box {
+  background-color: #fffaf5;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 700px;
+  text-align: left;
+}
+
+.experience-box h3 {
+  margin-top: 0;
+  color: #687149;
+}
+
+.contact-zone {
+  display: flex;
+  background-color: #fdf9f4;
+}
+
+.citation {
+  width: 50%;
+  padding: 60px 90px;
+  font-size: 20px;
+  font-style: italic;
+}
+
+.contact {
+  width: 50%;
+  background-color: #687149;
+  color: white;
+  padding: 45px 90px;
+}
+
+.contact h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.contact p {
+  font-size: 15px;
+}
+
+.contact a {
+  color: white;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  color: #f6cbd8;
+}
+
+footer {
+  background-color: #f6cbd8;
+  text-align: center;
+  padding: 18px;
+  font-size: 13px;
+}
+
+/* VERSION TÉLÉPHONE */
+@media screen and (max-width: 768px) {
+  header {
+    padding: 0 25px;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 90px;
+    right: 0;
+    background-color: #f6cbd8;
+    width: 100%;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  nav a {
+    display: block;
+    margin: 18px 0;
+  }
+
+  #menu-toggle:checked ~ nav {
+    display: block;
+  }
+
+  .hero,
+  .about,
+  .contact-zone {
+    flex-direction: column;
+  }
+
+  .hero-text,
+  .hero-img,
+  .about-text,
+  .qualites,
+  .citation,
+  .contact {
+    width: auto;
+  }
+
+  .hero-text {
+    padding: 60px 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 55px;
+  }
+
+  .hero-text p {
+    width: auto;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .about,
+  .projects,
+  .experiences {
+    padding: 45px 30px;
+  }
+
+  .qualites {
+    grid-template-columns: 1fr;
+  }
+}
